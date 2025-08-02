@@ -1,0 +1,22 @@
+[package]
+name = "bip39-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["partylikeits1983"]
+description = "A simple CLI tool for generating BIP39 mnemonic phrases"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/partylikeits1983/bip39-cli"
+homepage = "https://github.com/partylikeits1983/bip39-cli"
+documentation = "https://docs.rs/bip39-cli"
+keywords = ["bip39", "mnemonic", "cryptocurrency", "cli", "wallet"]
+categories = ["command-line-utilities", "cryptography"]
+readme = "README.md"
+
+[dependencies]
+bip39 = "1.1.0"
+clap = "4.0"
+rand = "0.8"
+
+[[bin]]
+name = "bip39-cli"
+path = "src/main.rs"
